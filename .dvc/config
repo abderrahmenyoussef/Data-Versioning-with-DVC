@@ -1,0 +1,10 @@
+[core]
+    remote = storage2
+['remote "storage"']
+    url = s3://mlops-dvc
+    endpointurl = http://localhost:9000
+    use_ssl = false
+    region = us-east-1
+['remote "storage2"']
+    url = s3://mlops-dvc-abdou
+    region = us-east-1
